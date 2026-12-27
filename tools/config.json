@@ -1,0 +1,33 @@
+{
+ "n": 4904,
+ "name": "Furniture Design Curator",
+ "function": "furniture design curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#a4f0c0",
+ "layout": "studio",
+ "port": 49040,
+ "defaults": [
+  30.0,
+  7.5,
+  2.0,
+  6.0
+ ],
+ "result": [
+  22.5,
+  3.75,
+  19.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (furniture pieces)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 44 v-14 a8 8 0 0 1 8-8 h48 a8 8 0 0 1 8 8 v14 M22 58 a10 10 0 0 1 20 0 v6 h36 v-6 a10 10 0 0 1 20 0 v18 H22 Z M32 88 v10 M88 88 v10\" fill=\"none\" stroke=\"#a4f0c0\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
